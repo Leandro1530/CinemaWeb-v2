@@ -1,0 +1,71 @@
+# === Python / Flask base ===
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Flask instance & local settings
+instance/
+.env
+.env.*
+.flaskenv
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+usuarios.db
+
+# Logs & runtime artifacts
+*.log
+logs/
+*.pid
+*.seed
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pylint.d/
+.pytype/
+.benchmarks/
+
+# Packaging / build
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Generated static files (app specific)
+# Keep styles and sources, ignore runtime outputs like QR & comprobantes
+static/qr/**
+static/comprobantes/**
+!static/qr/.gitkeep
+!static/comprobantes/.gitkeep
+
+# Editors & OS junk
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+# Swap/backup files
+*~
+*.swp
+*.swo
+*.tmp
+
+# Docker / container (uncomment if you add Docker)
+# .docker/
+# docker-compose.override.yml
+# .env.docker
